@@ -12,8 +12,8 @@
 
 ## 校验值（SHA-256）
 
-- `Nodigo-2.0.0.exe`：`b3b24b2902bdf599afc9791ac88e48bf602057ab8aababe44e95243e43670f31`
-- `Nodigo-2.0.0-mac-arm64.dmg`：`aaf6dfddbfd395a3e7259c071e4c5a9399ce00883a2d3024d818be30f8eb79e4`
+- `Nodigo-2.0.0.exe`：`181fdc68a41c621d7eabb5e462ebbc6fe29d559e812b23a6efa93d8a8a751d4a`
+- `Nodigo-2.0.0-mac-arm64.dmg`：`05ef526f62e1b8f756c2f69d33d8d6fa6729d7c3cc802e55d028157f0ca2eea8`
 - `Nodigo-android-v2.0.0.apk`：`007b7e2d032436a91c352c920a6415b3366eefef9d86a4b69ead4401c9500e11`
 
 > macOS 版当前为 ad-hoc 签名，首次打开如被系统拦截，请右键选择「打开」，或在「系统设置 → 隐私与安全性」中放行。
